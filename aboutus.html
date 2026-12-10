@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | VSCode Phone</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #171717;
+            line-height: 1.7;
+        }
+
+        :root {
+            --blue: #007acc;
+            --light-blue: #eaf6ff;
+            --gray: #777;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        header {
+            padding: 22px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 750;
+        }
+
+        .logo span {
+            color: var(--blue);
+        }
+
+        .back {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 100px 20px 85px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--light-blue);
+            color: var(--blue);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 7vw, 65px);
+            line-height: 1.12;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--gray);
+            font-size: 18px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 65px 0;
+        }
+
+        .section-label {
+            color: var(--blue);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 5vw, 44px);
+            line-height: 1.2;
+            margin-bottom: 22px;
+            letter-spacing: -1px;
+        }
+
+        .section-text {
+            color: var(--gray);
+            font-size: 16px;
+            max-width: 750px;
+        }
+
+        /* STORY */
+        .story {
+            background: #f8fbfd;
+            padding: 75px 0;
+        }
+
+        /* MISSION */
+        .mission {
+            text-align: center;
+        }
+
+        .mission .section-text {
+            margin: auto;
+        }
+
+        /* VALUES */
+        .values {
+            background: #f8fbfd;
+        }
+
+        .values-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border: 1px solid #edf0f2;
+            border-radius: 12px;
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue);
+            box-shadow: 0 12px 35px rgba(0, 122, 204, 0.08);
+        }
+
+        .card-number {
+            color: var(--blue);
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--gray);
+            font-size: 15px;
+        }
+
+        /* VISION */
+        .vision {
+            text-align: center;
+        }
+
+        .vision .section-text {
+            margin: auto;
+        }
+
+        /* CTA */
+        .cta {
+            background: #071c30;
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+            border-radius: 16px;
+            margin: 40px auto 80px;
+        }
+
+        .cta h2 {
+            font-size: clamp(30px, 5vw, 45px);
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #bdcbd8;
+            margin-bottom: 28px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            padding: 13px 30px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .cta a:hover {
+            background: #005fa3;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid #eee;
+            padding: 28px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 13px;
+        }
+
+        footer span {
+            color: var(--blue);
+        }
+
+        /* MOBILE */
+        @media (max-width: 650px) {
+            .hero {
+                padding: 75px 10px 60px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 50px 0;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 25px;
+            }
+
+            .cta {
+                margin: 20px auto 50px;
+                border-radius: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">VSCode <span>Phone</span></div>
+            <a href="/Index.html" class="back">← Back to Home</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero container">
+        <div class="tag">ABOUT VSCode PHONE</div>
+
+        <h1>
+            Coding without limits.<br>
+            <span>Freedom to create.</span>
+        </h1>
+
+        <p>
+            Bringing a familiar VSCode-inspired development experience
+            to your Android smartphone. Your ideas deserve a place to grow.
+        </p>
+    </div>
+
+    <!-- OUR STORY -->
+    <section class="story">
+        <div class="container">
+            <div class="section-label">01 — OUR STORY</div>
+
+            <h2 class="section-title">
+                A new way to experience development.
+            </h2>
+
+            <p class="section-text">
+                VSCode Phone was created with a simple idea:
+                make coding more accessible and convenient.
+                We believe a smartphone can be more than a device
+                for communication and entertainment. It can also
+                become a creative workspace where ideas turn into code.
+                Our goal is to bring essential development tools
+                closer to developers, learners and creators.
+            </p>
+        </div>
+    </section>
+
+    <!-- MISSION -->
+    <section class="mission container">
+        <div class="section-label">02 — OUR MISSION</div>
+
+        <h2 class="section-title">
+            Development should be accessible to everyone.
+        </h2>
+
+        <p class="section-text">
+            Our mission is to make mobile coding easier,
+            more flexible and accessible. Whether you're learning
+            programming, managing projects or experimenting with
+            new ideas, we want to make your development journey
+            more convenient.
+        </p>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values">
+        <div class="container">
+
+            <div class="values-heading">
+                <div class="section-label">03 — WHAT WE BELIEVE</div>
+                <h2 class="section-title">Built around creativity.</h2>
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="card-number">01 / FREEDOM</div>
+                    <h3>Freedom to Create</h3>
+                    <p>
+                        Your ideas shouldn't be limited by where you
+                        are or what device you're using.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">02 / SIMPLICITY</div>
+                    <h3>Simplicity Matters</h3>
+                    <p>
+                        Development tools should feel intuitive,
+                        accessible and comfortable to use.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">03 / ACCESSIBILITY</div>
+                    <h3>Technology for Everyone</h3>
+                    <p>
+                        Everyone deserves the opportunity to explore
+                        programming and build something meaningful.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">04 / GROWTH</div>
+                    <h3>Always Improving</h3>
+                    <p>
+                        We believe in continuous improvement and
+                        making the mobile coding experience better.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- VISION -->
+    <section class="vision container">
+        <div class="section-label">04 — OUR VISION</div>
+
+        <h2 class="section-title">
+            Your smartphone.<br>
+            Your development workspace.
+        </h2>
+
+        <p class="section-text">
+            We imagine a future where creating software isn't
+            restricted to a desk or laptop. We want to make your
+            smartphone a place where inspiration becomes code
+            and code becomes reality.
+        </p>
+    </section>
+
+    <!-- CTA -->
+    <div class="container">
+        <div class="cta">
+            <h2>Ready to start building?</h2>
+
+            <p>
+                Take your ideas wherever you go.
+                Your development journey starts here.
+            </p>
+
+            <a href="/Index.html">Explore VSCode Phone ↗</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            © 2026 VSCode Phone. All rights reserved.
+            <br>
+            Built for developers, learners & creators.
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Features | VSCode Phone</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #171717;
+}
+
+.features-page {
+  padding: 65px 5%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 30px 0 55px;
+}
+
+.tag {
+  color: #007acc;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 18px 0;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #007acc;
+}
+
+.hero p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: auto;
+}
+
+.section-title {
+  margin: 35px 0 22px;
+  font-size: 25px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  background: #f6f8fa;
+  border: 1px solid #e8edf2;
+  border-radius: 15px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #0000000d;
+  border-color: #b8ddf7;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #e1f1ff;
+  color: #007acc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 19px;
+  margin-bottom: 11px;
+}
+
+.feature-card p {
+  color: #737373;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.highlight {
+  background: #10263c;
+  color: white;
+  border-radius: 18px;
+  padding: 35px;
+  margin: 55px 0;
+  overflow: hidden;
+}
+
+.highlight .tag {
+  color: #63bdff;
+}
+
+.highlight h2 {
+  font-size: 29px;
+  margin: 15px 0;
+}
+
+.highlight p {
+  color: #c5d4e1;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.tool {
+  padding: 11px 16px;
+  border-radius: 7px;
+  background: #ffffff12;
+  border: 1px solid #ffffff20;
+  font-size: 12px;
+}
+
+.workflow {
+  margin-top: 55px;
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.workflow-card {
+  padding: 22px;
+  background: #f6f8fa;
+  border-radius: 12px;
+  border: 1px solid #e8edf2;
+}
+
+.workflow-card span {
+  color: #007acc;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.workflow-card h3 {
+  margin: 13px 0 8px;
+  font-size: 17px;
+}
+
+.workflow-card p {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.7;
+}
+
+.requirements {
+  background: #f6f8fa;
+  padding: 28px;
+  border-radius: 14px;
+  margin-top: 55px;
+}
+
+.requirements h2 {
+  margin-bottom: 20px;
+  font-size: 23px;
+}
+
+.requirement-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e2e6eb;
+  font-size: 13px;
+}
+
+.requirement-row:last-child {
+  border: none;
+}
+
+.requirement-row span:last-child {
+  color: #007acc;
+  font-weight: bold;
+  text-align: right;
+}
+
+.bottom {
+  text-align: center;
+  padding: 55px 15px 15px;
+}
+
+.bottom h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.bottom p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.bottom a {
+  display: inline-block;
+  margin-top: 22px;
+  background: #007acc;
+  color: white;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.bottom a:hover {
+  background: #005fa3;
+}
+
+@media(max-width:650px) {
+  .features-page {
+    padding: 40px 16px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight {
+    padding: 25px;
+  }
+
+  .requirement-row {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="features-page">
+
+  <header class="hero">
+    <span class="tag">POWERFUL. PORTABLE. OPEN SOURCE.</span>
+    <h1>Everything you need.<br><span>Right on your phone.</span></h1>
+    <p>
+      Experience a real VSCode development environment natively on Android.
+      Powerful tools, familiar workflows and complete coding freedom.
+    </p>
+  </header>
+
+  <h2 class="section-title">Explore Features</h2>
+
+  <div class="features-grid">
+
+    <article class="feature-card">
+      <div class="feature-icon">⌨</div>
+      <h3>Real VSCode Experience</h3>
+      <p>
+        Get the Monaco Editor, familiar Workbench interface,
+        Command Palette and the VSCode features developers already know.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">🧩</div>
+      <h3>Extension Support</h3>
+      <p>
+        Extend your coding environment with themes, language support,
+        linters and more through the Open VSX extension registry.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">▣</div>
+      <h3>Integrated Terminal</h3>
+      <p>
+        Use a full Bash terminal with real PTY support.
+        Run tmux, Bash commands, Node.js REPL and Python REPL.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Built-in Developer Tools</h3>
+      <p>
+        Get Node.js, Python 3, Git, npm, SSH, tmux, make,
+        ripgrep and essential development tools out of the box.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">◉</div>
+      <h3>Offline-First Coding</h3>
+      <p>
+        Your development environment runs locally on your Android device.
+        Continue working without depending on a cloud IDE.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3>Mobile-Optimized Interface</h3>
+      <p>
+        Use the Extra Key Row with Ctrl, Alt, Tab, Esc,
+        F1-F12, symbols, cursor trackpad and clipboard bridge.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">⇄</div>
+      <h3>SSH Ready</h3>
+      <p>
+        Connect to remote machines using bundled OpenSSH tools,
+        including ssh, ssh-keygen, scp and sftp.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">⌘</div>
+      <h3>Multiple Programming Languages</h3>
+      <p>
+        Select your preferred languages. Ruby, Java 25 and
+        C/C++ toolchains can be installed on demand.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">▤</div>
+      <h3>Dev Server Preview</h3>
+      <p>
+        Preview a running development server directly in an
+        editor tab or open it in your device browser.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">文</div>
+      <h3>Multilingual Interface</h3>
+      <p>
+        The editor interface follows your phone language,
+        supporting 13 languages without installing language packs.
+      </p>
+    </article>
+
+  </div>
+
+  <section class="highlight">
+    <span class="tag">YOUR DEVELOPMENT TOOLKIT</span>
+    <h2>Everything starts locally.</h2>
+    <p>
+      VSCode Phone brings essential development tools directly
+      to your Android device. Build projects, work with code
+      and manage your development environment from one place.
+    </p>
+
+    <div class="tools">
+      <span class="tool">Node.js</span>
+      <span class="tool">Python 3</span>
+      <span class="tool">Git</span>
+      <span class="tool">npm</span>
+      <span class="tool">Bash</span>
+      <span class="tool">SSH</span>
+      <span class="tool">tmux</span>
+      <span class="tool">Ruby</span>
+      <span class="tool">Java 25</span>
+      <span class="tool">C/C++</span>
+    </div>
+  </section>
+
+  <section class="workflow">
+    <span class="tag">SIMPLE WORKFLOW</span>
+    <h2 class="section-title">From installation to coding.</h2>
+
+    <div class="workflow-grid">
+      <div class="workflow-card">
+        <span>STEP 01</span>
+        <h3>Download</h3>
+        <p>Get the Android APK and install it on your compatible device.</p>
+      </div>
+
+      <div class="workflow-card">
+        <span>STEP 02</span>
+        <h3>Set Up</h3>
+        <p>Open the app, let the core components extract and select your languages.</p>
+      </div>
+
+      <div class="workflow-card">
+        <span>STEP 03</span>
+        <h3>Start Building</h3>
+        <p>Open your editor, use the terminal and start working on projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="requirements">
+    <h2>System Requirements</h2>
+
+    <div class="requirement-row">
+      <span>Operating System</span>
+      <span>Android 10+</span>
+    </div>
+
+    <div class="requirement-row">
+      <span>Architecture</span>
+      <span>ARM64-v8a</span>
+    </div>
+
+    <div class="requirement-row">
+      <span>WebView</span>
+      <span>Chrome 125+</span>
+    </div>
+
+    <div class="requirement-row">
+      <span>RAM</span>
+      <span>4 GB recommended</span>
+    </div>
+
+    <div class="requirement-row">
+      <span>Free Storage</span>
+      <span>Approximately 800 MB</span>
+    </div>
+  </section>
+
+  <footer class="bottom">
+    <h2>Ready to start coding?</h2>
+    <p>
+      Your phone is more capable than you think.<br>
+      Turn your ideas into real projects with VSCode Phone.
+    </p>
+
+    <a href="https://github.com/CROGNIZANT/vscode-phone/releases">
+      Download VSCode Phone ↗
+    </a>
+  </footer>
+
+</main>
+
+</body>
+</html>
